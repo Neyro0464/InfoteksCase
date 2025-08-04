@@ -1,0 +1,18 @@
+[2025-08-04 01:08:53][Main] Application started. Type 'help' for commands.
+[2025-08-04 01:08:54][Reader] Buffer: []
+[2025-08-04 01:08:55][Reader] Buffer: []
+[2025-08-04 01:08:56][Reader] Buffer: []
+[2025-08-04 01:08:57][Reader] Buffer: []
+[2025-08-04 01:08:58][Writer] Inserted 11
+[2025-08-04 01:08:58][Reader] Buffer: [11]
+[2025-08-04 01:08:59][Reader] Buffer: [11]
+[2025-08-04 01:09:00][Reader] Buffer: [11]
+[2025-08-04 01:09:00][Writer] Exiting...
+[2025-08-04 01:09:00][Reader] Buffer: [11]
+[2025-08-04 01:17:20][Main] Application started. Type 'help' for commands.
+[2025-08-04 01:17:20][Main] Buffer: []
+[2025-08-04 01:17:28][Writer] Inserted 10
+[2025-08-04 01:17:28][Reader] Buffer: [10]
+[2025-08-04 01:17:34][Writer] Inserted 100
+[2025-08-04 01:17:34][Reader] Buffer: [10, 100]
+[2025-08-04 01:17:38][Writer] Exiting...
